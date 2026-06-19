@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "custommod:custom_ore"
+  },
+  "result": "custommod:custom_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}
